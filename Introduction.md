@@ -1,0 +1,3 @@
+This project investigates the performance of Markowitz Portfolio Optimization during the COVID-19 pandemic, characterized by unprecedented volatility and economic uncertainty. We analyze whether portfolios optimized specifically for the COVID-19 period outperformed pre-COVID optimized portfolios in terms of risk-adjusted returns. Our study focuses on a selection of DJ60 stocks and 10-year Treasury yields as a proxy for the risk-free rate.
+
+Keywords: Portfolio Optimization, Markowitz Model, COVID-19, Financial Markets, Risk Management, Efficient Frontier
